@@ -1,0 +1,50 @@
+/* 全局容器样式 */
+.container {
+  max-width: 1200px;
+  margin: 2em auto;
+  padding: 0 1em;
+}
+
+/* 表格样式（补充表格组件的默认样式） */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1em;
+}
+
+th,
+td {
+  border: 1px solid #ddd;
+  padding: 0.8em;
+  text-align: left;
+}
+
+th {
+  background-color: #f5f5f5;
+  font-weight: bold;
+}
+
+tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+/* 继承表单样式（避免重复） */
+.form {
+  @extend .form;
+}
+
+.formItem {
+  @extend .formItem;
+}
+
+.formTextArea {
+  @extend .formTextArea;
+}
+
+.arrayItem {
+  @extend .arrayItem;
+}
+
+.buttonItem {
+  @extend .buttonItem;
+}
